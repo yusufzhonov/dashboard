@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo Dashboard</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Dashboard</h1>
+            <button class="btn-add">Добавить задачу</button>
+        </div>
+
+        <div class="view-toggle">
+            <span>Показать задачи как:</span>
+            <button class="active">Таблица</button>
+            <button>Плитка</button>
+        </div>
+
+        
+        <div class="cards-view hidden" id="cardsView">
+            
+        </div>
+
+
+        <div class="table-view" id="tableView">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Заголовок задачи</th>
+                        <th>Описание задачи</th>
+                        <th>Дата</th>
+                        <th>Время</th>
+                        <th>Выполнено</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal">
+            <h2>Добавить задачу</h2>
+            <form>
+                <div class="form-group">
+                    <input type="text" name="title" placeholder="Заголовок" required>
+                </div>
+                <div class="form-group">
+                    <input type="text" name="description" placeholder="Описание" required>
+                </div>
+                <div class="form-group">
+                    <input type="date" name="date" required>
+                </div>
+                <div class="form-group">
+                    <input type="time" name="time" required>
+                </div>
+                <div class="form-group">
+                    <select name="status" required>
+                        <option value="">Статус задачи</option>
+                        <option value="new">Не выполнено</option>
+                        <option value="done">Готово</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn-submit">Добавить</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="./main.js" type="module"></script>
+</body>
+</html>
